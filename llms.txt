@@ -1,0 +1,22 @@
+# Quantum Pilot Wigner Readout
+
+> What pilot energy lets an unknown optical signal reveal its input parity under a new hidden uniform transmission on every shot?
+
+The signal has mean photon number at most one. A separate pilot shares the power transmission draw. Charge every signal copy and the expected total launched pilot photons. There is no access to the loss ports. Estimation and the test of global Wigner nonnegativity against origin negativity have the same asymptotic order. The alternative is at a specified point.
+
+## Results and proofs
+
+- [Overview](README.md) compares equal energy and equal signal-shot counts.
+- [Theorem](science/README.md) defines the two tasks, quantum pilots, classically labelled coherent pilots, and adaptive access.
+- [Estimator](science/estimator.md) isolates each odd population by conditional factorial moments and adjacent counts.
+- [Hard sources](science/sources.md) supplies the positive null and density bounds.
+- [Converse](science/converse.md) proves the hidden-register coupling and charges the two actual histories.
+- [Limits](science/limits.md) explains the record-sensitive thermal example and the exponential obstruction below a fixed transmission ceiling.
+
+## Study and reproduce
+
+- [Worked example](learning/TUTORIAL.md) starts with one pilot photon.
+- [Background](learning/BRIDGE.md) links a single optical review to the model.
+- [Milestones](learning/MILESTONES.md) maps the prerequisite and proof questions.
+- [Related work](references/RELATED_WORK.md) separates fixed attenuation, channel sensing and uniform-mixture inversion. See the [bibliography](references/references.bib).
+- [Checks](verification/README.md) explains how to run [the Python script](verification/check.py) and what its finite comparisons cover.
