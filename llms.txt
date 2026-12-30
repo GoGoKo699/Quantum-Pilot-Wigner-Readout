@@ -20,3 +20,6 @@ The signal has mean photon number at most one. A separate pilot shares the power
 - [Milestones](learning/MILESTONES.md) maps the prerequisite and proof questions.
 - [Related work](references/RELATED_WORK.md) separates fixed attenuation, channel sensing and uniform-mixture inversion. See the [bibliography](references/references.bib).
 - [Checks](verification/README.md) explains how to run [the Python script](verification/check.py) and what its finite comparisons cover.
+
+Reading parity under hidden uniform loss — science/squeezed-uniform-loss.md
+At mean photon number at most one and parity magnitude at least ε, a single squeezer per copy with intensity gain at most 1/ε permits O(ε⁻² log²(1/ε)) copies without a pilot. Randomized single-quadrature homodyne requires Ω(ε^(−7/2)) copies.

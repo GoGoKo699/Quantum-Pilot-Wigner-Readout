@@ -39,6 +39,14 @@ python3 -B verification/check.py
 
 The [verification guide](verification/README.md) describes 600 exact score checks, source positivity tests and finite comparisons of purification overlaps.
 
+## Reading parity under hidden uniform loss
+
+At mean photon number at most one and parity magnitude at least ε, a single squeezer per copy with intensity gain at most 1/ε permits O(ε⁻² log²(1/ε)) copies without a pilot. Randomized single-quadrature homodyne requires Ω(ε^(−7/2)) copies.
+
+Inverting the uniformly averaged loss channel recovers those contributions without learning the individual transmissions. See also [Gaussian-Gain-Parity-Readout](https://github.com/GoGoKo699/Gaussian-Gain-Parity-Readout). Oriented squeezing selects the phase-space scales that contribute to input parity.
+
+[Result and argument](science/squeezed-uniform-loss.md)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
