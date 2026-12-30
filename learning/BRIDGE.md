@@ -25,3 +25,9 @@ The signal and pilot counts are independent **given** the transmission and fixed
 For the proof, use root fidelity, equal to the modulus of the inner product for pure states. Square-root conventions matter when comparing formulas with a squared fidelity. The Wigner function here uses complex amplitude coordinates normalized so that the vacuum has value $`2/\pi`$ at the origin.
 
 Continue with the [worked example](TUTORIAL.md), the [milestones](MILESTONES.md), or the [precise experiment](../science/README.md).
+
+## Reading parity under hidden uniform loss
+
+Use [Weedbrook et al., *Gaussian Quantum Information*](https://arxiv.org/abs/1110.3234v1), §§II.A–C, II.E and V.B alongside the existing milestones. Average over transmission before differentiating the radial characteristic function. Compare measuring an integral of Weyl operators with sampling a single quadrature in each shot.
+
+[Work through the argument](../science/squeezed-uniform-loss.md).
